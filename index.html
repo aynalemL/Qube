@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Afaan Oromoo Kids Learning App</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-live="polite">
+      <header class="top-bar">
+        <button class="icon-button" id="homeButton" aria-label="Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+        </button>
+        <div class="progress-wrap" aria-label="Progress">
+          <div class="star-track" id="starTrack"></div>
+          <div class="progress-bar"><span id="progressFill"></span></div>
+        </div>
+        <button class="icon-button" id="soundButton" aria-label="Repeat sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.3-.8a5 5 0 0 1 0 7.6l1.5 1.5a7.1 7.1 0 0 0 0-10.6l-1.5 1.5z"/></svg>
+        </button>
+      </header>
+
+      <section class="stage" id="stage">
+        <div class="pattern-band" aria-hidden="true"></div>
+        <section class="game-panel" id="gamePanel"></section>
+      </section>
+
+      <nav class="module-nav" aria-label="Learning games">
+        <button class="nav-button active" data-module="qubee" aria-label="Qubee matcher">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 19 11 5h2l4.4 14h-2.3l-.9-3.1H9.8L8.9 19H6.6zm3.8-5.2h3.2L12 8.5l-1.6 5.3z"/></svg>
+        </button>
+        <button class="nav-button" data-module="animals" aria-label="Bineensota sorter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5c0-3.2 2.7-5.8 6-5.8s6 2.6 6 5.8V18a2 2 0 0 1-2 2h-1.1c-.8 0-1.4-.6-1.4-1.4v-.4h-3v.4c0 .8-.6 1.4-1.4 1.4H8a2 2 0 0 1-2-2v-5.5zm2.3-6.1a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm7.4 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+        </button>
+        <button class="nav-button" data-module="body" aria-label="Qaama builder">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-5 8a2 2 0 0 0-2 2v1h4v5h2v-5h2v5h2v-5h4v-1a2 2 0 0 0-2-2H7z"/></svg>
+        </button>
+      </nav>
+
+      <div class="celebration" id="celebration" aria-hidden="true"></div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
